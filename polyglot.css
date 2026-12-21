@@ -1,0 +1,7 @@
+#polyglot-panel { color: #d6dee7; }
+#polyglot-panel h2, #polyglot-panel h3 { color: var(--primary); margin: 0 0 12px; }
+#polyglot-panel h4 { color: #edf3f8; margin: 12px 0; }
+#polyglot-panel button:focus-visible, #polyglot-panel summary:focus-visible { outline: 2px solid var(--secondary); outline-offset: 2px; }
+#polyglot-panel button:disabled { opacity: .5; cursor: wait; }
+#polyglot-panel .btn-secondary { color: #c1cbd7; border-color: #586575; }
+#poly-flow { color: #d6dee7; font-family: inherit; }
